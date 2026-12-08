@@ -1,6 +1,4 @@
-﻿using Bogus;
-
-// ReSharper disable RedundantArgumentDefaultValue
+﻿// ReSharper disable RedundantArgumentDefaultValue
 // ReSharper disable UnusedParameter.Local
 
 public class FakerUsage

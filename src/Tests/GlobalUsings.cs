@@ -1,1 +1,2 @@
-﻿global using WaffleGenerator;
+﻿global using Bogus;
+global using WaffleGenerator;
