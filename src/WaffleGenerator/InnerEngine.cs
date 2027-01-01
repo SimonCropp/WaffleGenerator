@@ -2,6 +2,9 @@ using System.Globalization;
 
 class InnerEngine(Func<int, int> random)
 {
+    // Tests pin this, so that output from a seeded Random does not change each year.
+    internal static Func<int> CurrentYear = () => DateTime.Now.Year;
+
     int cardinalSequence;
     int ordinalSequence;
     string? title;
@@ -138,7 +141,7 @@ class InnerEngine(Func<int, int> random)
     }
 
     void RandomDate(StringBuilder output) =>
-        output.AppendFormat("{0:04u}", DateTime.Now.Year - random(31));
+        output.AppendFormat("{0:0000}", CurrentYear() - random(31));
 
     static string TitleCaseWords(string input) =>
         CultureInfo.CurrentCulture.TextInfo.ToTitleCase(input);
